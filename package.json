@@ -1,0 +1,7 @@
+{
+  "name": "outfit-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Upload your clothes and get sleek, sporty outfit combinations, powered by a built-in outfit-generation API. No build step."
+}

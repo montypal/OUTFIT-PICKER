@@ -1,0 +1,16 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# vercel
+.vercel
+
+# logs
+*.log
+
+# dependencies (none required, but just in case)
+node_modules/

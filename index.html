@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0c" />
+    <title>Outfit Studio — your wardrobe, styled</title>
+    <meta
+      name="description"
+      content="Upload your clothes and get sleek, sporty outfit combinations, powered by a built-in outfit-generation API."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z" fill="#0a0a0c" />
+            </svg>
+          </div>
+          <div class="brand-name">Outfit <span>Studio</span></div>
+        </div>
+        <nav class="nav" id="nav">
+          <button data-action="nav" data-view="wardrobe">
+            <span class="label">Wardrobe</span>
+            <span class="count" id="count-items" hidden></span>
+          </button>
+          <button data-action="nav" data-view="studio">
+            <span class="label">Studio</span>
+          </button>
+          <button data-action="nav" data-view="saved">
+            <span class="label">Saved</span>
+            <span class="count" id="count-saved" hidden></span>
+          </button>
+        </nav>
+      </header>
+
+      <main id="main"><!-- views render here --></main>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
